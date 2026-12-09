@@ -77,3 +77,6 @@ AGENTS.md
 # pliki tymczasowe pakietu Office
 ~$*
 *.tmp
+
+# licencja z szablonu Expo (nie publikujemy)
+LICENSE
