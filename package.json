@@ -1,0 +1,90 @@
+{
+  "name": "destivo",
+  "version": "1.0.22",
+  "main": "index.ts",
+  "private": true,
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "check:env": "node scripts/check-env.js",
+    "benchmark": "jest --config scripts/benchmark/jest.benchmark.config.js",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:clear": "jest --clearCache",
+    "postinstall": "patch-package"
+  },
+  "dependencies": {
+    "@noble/ciphers": "^1.3.0",
+    "@powersync/common": "2.1.0",
+    "@powersync/react-native": "^2.1.0",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "@react-native-community/datetimepicker": "8.4.4",
+    "@react-native-community/slider": "5.0.1",
+    "@react-navigation/bottom-tabs": "^7.18.14",
+    "@react-navigation/native": "^7.3.13",
+    "@react-navigation/native-stack": "^7.18.6",
+    "@supabase/supabase-js": "^2.112.0",
+    "@types/qrcode": "^1.5.6",
+    "expo": "~54.0.0",
+    "expo-brightness": "~14.0.8",
+    "expo-crypto": "~15.0.9",
+    "expo-dev-client": "~6.0.21",
+    "expo-document-picker": "~14.0.8",
+    "expo-file-system": "~19.0.24",
+    "expo-image-manipulator": "~14.0.8",
+    "expo-image-picker": "~17.0.11",
+    "expo-local-authentication": "~17.0.9",
+    "expo-location": "~19.0.8",
+    "expo-notifications": "~0.32.17",
+    "expo-print": "~15.0.8",
+    "expo-secure-store": "~15.0.8",
+    "expo-sharing": "~14.0.8",
+    "expo-status-bar": "~3.0.9",
+    "expo-task-manager": "~14.0.9",
+    "jpeg-js": "^0.4.4",
+    "jsqr": "^1.4.0",
+    "nativewind": "^4.2.6",
+    "pako": "^3.0.2",
+    "qrcode": "^1.5.4",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-maps": "1.20.1",
+    "react-native-pdf-thumbnail": "^2.0.0",
+    "react-native-reanimated": "~4.1.1",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-url-polyfill": "^4.0.0",
+    "upng-js": "^2.1.0",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@testing-library/jest-native": "^5.4.3",
+    "@testing-library/react-native": "^12.4.3",
+    "@types/jest": "29.5.14",
+    "@types/react": "~19.1.10",
+    "jest": "~29.7.0",
+    "jest-expo": "~54.0.17",
+    "patch-package": "^8.0.0",
+    "react-native-worklets": "^0.8.0",
+    "react-test-renderer": "19.1.0",
+    "tailwindcss": "^3.3.2",
+    "typescript": "~5.9.2"
+  },
+  "jest": {
+    "preset": "jest-expo",
+    "setupFiles": [
+      "<rootDir>/jest.setup.js",
+      "@react-native-async-storage/async-storage/jest/async-storage-mock"
+    ],
+    "setupFilesAfterEnv": [
+      "@testing-library/jest-native/extend-expect"
+    ],
+    "moduleNameMapper": {
+      "^@react-native-async-storage/async-storage$": "<rootDir>/__mocks__/@react-native-async-storage/async-storage.js"
+    },
+    "testTimeout": 15000,
+    "maxWorkers": "50%"
+  }
+}
